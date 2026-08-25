@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 西安蒋工｜xianjianggong
 
-<!--
-**xianjianggong/xianjianggong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+西安本地独立全栈开发者，专注中小企业软件定制开发。
 
-Here are some ideas to get you started:
+💡开发理念：
+不直接套用通用模板，优先梳理企业真实业务流程，把业务语言转化为软件方案，交付贴合实际使用的业务系统。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩服务范围
+- 企业管理后台、CRM、业务流程定制开发
+- 现有系统二次开发、功能迭代、数据改造
+- 需求梳理、方案设计、技术咨询
+- 西安地区支持线下当面沟通需求
+
+> ⚠️说明：承接的商业客户项目代码均为私有仓库，不会对外开源。
+> Demo、工具类小开源项目会公开在此账号下。
+
+## 🔗更多资料
+完整案例、服务介绍：http://www.xianjianggong.com
+业务邮箱：13468880230@qq.com
+
+## 🛠技术栈
+后端开发｜Web全栈｜数据库设计｜业务系统架构
